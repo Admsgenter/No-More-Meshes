@@ -1,0 +1,118 @@
+{
+    "parent": "block/block",
+    "textures": {
+        "particle": "block/oak_planks",
+        "texture": "block/oak_planks",
+        "mesh": "exdeorum:item/mesh/string_mesh"
+    },
+    "elements": [
+        {
+            "from": [0, 11, 0],
+            "to": [15, 16, 1],
+            "faces": {
+                "up": {"texture": "#texture"},
+                "down": {"texture": "#texture"},
+                "north": {"texture": "#texture"},
+                "south": {"texture": "#texture"},
+                "west": {"texture": "#texture"},
+                "east": {"texture": "#texture"}
+            }
+        },
+        {
+            "from": [15, 11, 0],
+            "to": [16, 16, 15],
+            "faces": {
+                "up": {"texture": "#texture"},
+                "down": {"texture": "#texture"},
+                "north": {"texture": "#texture"},
+                "south": {"texture": "#texture"},
+                "west": {"texture": "#texture"},
+                "east": {"texture": "#texture"}
+            }
+        },
+        {
+            "from": [1, 11, 15],
+            "to": [16, 16, 16],
+            "faces": {
+                "up": {"texture": "#texture"},
+                "down": {"texture": "#texture"},
+                "north": {"texture": "#texture"},
+                "south": {"texture": "#texture"},
+                "west": {"texture": "#texture"},
+                "east": {"texture": "#texture"}
+            }
+        },
+        {
+            "from": [0, 11, 1],
+            "to": [1, 16, 16],
+            "faces": {
+                "up": {"texture": "#texture"},
+                "down": {"texture": "#texture"},
+                "north": {"texture": "#texture"},
+                "south": {"texture": "#texture"},
+                "west": {"texture": "#texture"},
+                "east": {"texture": "#texture"}
+            }
+        },
+        {
+            "from": [1, 0, 1],
+            "to": [2, 16, 2],
+            "faces": {
+                "up": {"texture": "#texture"},
+                "down": {"texture": "#texture"},
+                "north": {"texture": "#texture"},
+                "south": {"texture": "#texture"},
+                "west": {"texture": "#texture"},
+                "east": {"texture": "#texture"}
+            }
+        },
+        {
+            "from": [1, 0, 14],
+            "to": [2, 16, 15],
+            "faces": {
+                "up": {"texture": "#texture"},
+                "down": {"texture": "#texture"},
+                "north": {"texture": "#texture"},
+                "south": {"texture": "#texture"},
+                "west": {"texture": "#texture"},
+                "east": {"texture": "#texture"}
+            }
+        },
+        {
+            "from": [14, 0, 1],
+            "to": [15, 16, 2],
+            "faces": {
+                "up": {"texture": "#texture"},
+                "down": {"texture": "#texture"},
+                "north": {"texture": "#texture"},
+                "south": {"texture": "#texture"},
+                "west": {"texture": "#texture"},
+                "east": {"texture": "#texture"}
+            }
+        },
+        {
+            "from": [14, 0, 14],
+            "to": [15, 16, 15],
+            "faces": {
+                "up": {"texture": "#texture"},
+                "down": {"texture": "#texture"},
+                "north": {"texture": "#texture"},
+                "south": {"texture": "#texture"},
+                "west": {"texture": "#texture"},
+                "east": {"texture": "#texture"}
+            }
+        },
+        {
+            "from": [1, 11, 1],
+            "to": [15, 12, 15],
+            "faces": {
+                "up": {"texture": "#mesh"},
+                "down": {"texture": "#mesh"},
+                "north": {"texture": "#mesh"},
+                "south": {"texture": "#mesh"},
+                "west": {"texture": "#mesh"},
+                "east": {"texture": "#mesh"}
+            }
+        }
+    ]
+}

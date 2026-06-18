@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "B B",
+        "BSB",
+        "G G"
+    ],
+    "key": {
+        "B": {"tag": "minecraft:planks"},
+        "G": {"tag": "forge:rods/wooden"},
+        "S": {"tag": "exdeorum:sieve_meshes"}
+    },
+    "result": {"item": "no_more_meshes:sieve"}
+}
